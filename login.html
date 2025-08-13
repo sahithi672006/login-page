@@ -1,0 +1,144 @@
+<html>
+<head>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(50, 0, 80, 0.6), rgba(30, 0, 50, 0.6));
+            
+}
+
+.login-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+    width: 320px;
+    text-align: center;
+    color: #fff;
+}
+
+.login-container h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 14px;
+}
+
+.input-box input::placeholder {
+    color: #ddd;
+}
+
+.input-box .icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 1.5rem;
+}
+
+.options a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #4b0082;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #e0e0e0;
+}
+
+.register-text {
+    font-size: 13px;
+    margin-top: 1rem;
+}
+
+.register-text a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+    </style>
+    
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Login</h2>
+        <form>
+            <div class="input-box">
+                <input type="text" placeholder="Username" required>
+                <span class="icon">👤</span>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+                <span class="icon">🔒</span>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+
+            <p class="register-text">
+                Don’t have an account? <a href="#">Register</a>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>
